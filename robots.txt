@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://armansu.kz/sitemap.xml
